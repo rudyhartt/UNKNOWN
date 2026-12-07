@@ -1,10 +1,10 @@
-# SOCRATES
+# UNKNOWN
 
 **An examined life. An open conversation.**
 
 An independent, open-source philosophy curriculum for the **Advanced Learner**, created by Rudy Hartt. A quiet white-on-black interface connects lectures with primary and scholarly readings, argument exercises, seminar questions, assessments and an independent research project.
 
-[Open SOCRATES](https://socrates-philosophy.r-hartt.chatgpt.site)
+[Open UNKNOWN](https://unknown.r-hartt.chatgpt.site)
 
 ## The curriculum
 
@@ -16,7 +16,7 @@ Three stages connect 24 modules and 144 guided study units:
 
 Lectures provide entry points. Each study unit pairs its video with substantive reading and original written work. Workload estimates include close reading, exercises, writing and revision; they are flexible planning guides, not video durations. Some primary works require library access. Linked scholarly companions remain useful starting points.
 
-SOCRATES is not an accredited institution and does not award credit or a qualification. Inclusion of a lecture does not imply the educator's endorsement or affiliation.
+UNKNOWN is not an accredited institution and does not award credit or a qualification. Inclusion of a lecture does not imply the educator's endorsement or affiliation.
 
 ## Features
 

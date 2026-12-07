@@ -1,4 +1,4 @@
-# Contributing to SOCRATES
+# Contributing to UNKNOWN
 
 Keep the experience thoughtful, accessible and useful for sustained independent study.
 

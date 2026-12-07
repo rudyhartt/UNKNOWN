@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import './globals.css';
 export const metadata: Metadata = {
-  title: 'SOCRATES — An examined life',
+  title: 'UNKNOWN — An examined life',
   description: 'An independent philosophy curriculum. Watch, read, question, and develop an argument of your own.',
   robots: { index: false, follow: false },
   icons: { icon: '/favicon.svg' },
